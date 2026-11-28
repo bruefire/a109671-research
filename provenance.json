@@ -1,0 +1,21 @@
+{
+  "source_snapshot": "5d988de6c0e31054aecc6e71e0f6cc7852ce1334",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean_version": "4.33.1",
+  "unchanged_lean_source_sha256": {
+    "Framework.lean": "1a63bda6cffc62021b6a3ddfd221c7074e28b011471c8e9f3f1b09c203236964",
+    "Dyadic.lean": "7e5296715818120da8fc914def3808309fa9095a5461061cdd3c971c71746fb2",
+    "Streaming.lean": "965e0a703c6a0228308410747fd9626035910b821deb2ef675ce4ac72425c393",
+    "Affine.lean": "fae3ff07a22ad498f259a327905c9a3c85f60a1cac8b97b865931cebfcf54f93",
+    "Deficit.lean": "e61a7418f91f5677706aa424b2250b2e4e44b08543415dde2baa36ed241e0fbe",
+    "Modular.lean": "19d6a323fe34236211ead33096caf381c2b89f9c12d962fcd6100b7640e1e3ed",
+    "Boundary.lean": "e29771a5e3cf0adcc2146a833a5af536ff5204f26e04d9d7e1f1f834f3451e9d",
+    "BoundaryDeficit.lean": "82a64e6479f35d16332cad7cce64abd20e75296ea14decd10692e16d10f9cbf8",
+    "BoundaryCriterion.lean": "975576bb7dd89cc081d5613ee9e1069fecd9792a21110b80410b484130cea86c",
+    "SeedGraph.lean": "dd3aeef2f62952eb5204ad884051e18b0b69c1147520734a8903236005b92b00",
+    "FinitePowers.lean": "04c9c21e558a884d2f34aedc6a5207ceb756c7aa8b161c60c273b9f799ea688c",
+    "Reduction.lean": "186d18cbb0c27446a32cf16a317ab09da4094214e7c559f38e656638cb66b9c9",
+    "BoundaryClassification.lean": "f5c32fd013c00e8963fbaa90dffbd0cd644aa82a2f306fdc0f925ffa0667b2ad",
+    "SizeControl.lean": "64528735f71e1810febe2c577d08d4cf00a118ae2bbd449dd30c049301373c3a"
+  }
+}

@@ -1,0 +1,23 @@
+import Affine
+import Modular
+import BoundaryCriterion
+import FinitePowers
+import BoundaryClassification
+import SizeControl
+import Reduction
+
+/-! Statement and axiom audit of the report's principal results. -/
+#check A109671Research.surjective_mod_two_power
+#check A109671Research.dyadic_eventual_affine
+#check A109671Research.fixed_window_avoids_even
+#check A109671Research.powers_two_through_21
+#check A109671Research.seed_nonexceptional_boundary
+#check A109671Research.surjective_of_three_boundary_coverage
+#check A109671RetryAudit.surjective_iff_small_modular_representatives
+#print axioms A109671Research.surjective_mod_two_power
+#print axioms A109671Research.fixed_window_avoids_even
+#print axioms A109671Research.powers_two_through_21
+#print axioms A109671Research.seed_nonexceptional_boundary
+#print axioms A109671Research.surjective_of_three_boundary_coverage
+#print axioms A109671RetryAudit.surjective_iff_small_modular_representatives
+#print axioms OMA.R_OeisA109671_conjecture_R1.main

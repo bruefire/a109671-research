@@ -1,0 +1,23 @@
+A109671Research.surjective_mod_two_power (e m : ℕ) : ∃ n, 0 < n ∧ OeisA109671.a n ≡ m [MOD 2 ^ e]
+A109671Research.dyadic_eventual_affine (k : ℕ) (hk : 0 < k) :
+  A109671Research.EventualAffine (fun r => OeisA109671.a (2 ^ (2 * r) + k)) ↑(OeisA109671.a k) ∧
+    A109671Research.EventualAffine (fun r => OeisA109671.a (2 ^ (2 * r + 1) + k)) ↑(OeisA109671.a k)
+A109671Research.fixed_window_avoids_even (K M : ℕ) (hM : M % 2 = 0) :
+  ∃ S, ∀ (m : ℕ), S ≤ m → ∀ k ≤ K, OeisA109671.a (2 ^ m + k) ≠ M
+A109671Research.powers_two_through_21 (e : ℕ) (he : e ≤ 21) : ∃ n, 0 < n ∧ OeisA109671.a n = 2 ^ e
+A109671Research.seed_nonexceptional_boundary {p B b : ℕ} (hs : A109671Research.Seed p B)
+  (hb : OeisA109671.a (B + 4) = b) (hbp : b ≠ p) (hbdouble : b ≠ 2 * p - 1) : B % 24 = 12
+A109671Research.surjective_of_three_boundary_coverage (hcover : A109671Research.ThreeBoundaryCoverage) (M : ℕ) :
+  0 < M → ∃ n, 0 < n ∧ OeisA109671.a n = M
+A109671RetryAudit.surjective_iff_small_modular_representatives :
+  (∀ (M : ℕ), 0 < M → ∃ n, 0 < n ∧ OeisA109671.a n = M) ↔
+    ∀ (M : ℕ), 0 < M → ∃ e n, M < 2 ^ e ∧ 0 < n ∧ n < 2 * 2 ^ e ∧ OeisA109671.a n ≡ M [MOD 2 ^ e]
+'A109671Research.surjective_mod_two_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A109671Research.fixed_window_avoids_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A109671Research.powers_two_through_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A109671Research.seed_nonexceptional_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A109671Research.surjective_of_three_boundary_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A109671RetryAudit.surjective_iff_small_modular_representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_OeisA109671_conjecture_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]

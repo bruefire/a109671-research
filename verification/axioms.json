@@ -1,0 +1,605 @@
+[
+  {
+    "module": "Affine",
+    "theorem": "A109671Research.EventualAffine.step",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Affine",
+    "theorem": "A109671Research.EventualAffine.shift_down",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Affine",
+    "theorem": "A109671Research.dyadic_eventual_affine",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Affine",
+    "theorem": "A109671Research.dyadic_even_offset_grows",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Affine",
+    "theorem": "A109671Research.dyadic_odd_offset_grows",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Affine",
+    "theorem": "A109671Research.fixed_offset_avoids_even",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Affine",
+    "theorem": "A109671Research.fixed_window_avoids_even",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Affine",
+    "theorem": "A109671Research.fixed_offset_eventual_recurrence",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Audit",
+    "theorem": "A109671Research.surjective_mod_two_power",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Audit",
+    "theorem": "A109671Research.fixed_window_avoids_even",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Audit",
+    "theorem": "A109671Research.powers_two_through_21",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Audit",
+    "theorem": "A109671Research.seed_nonexceptional_boundary",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Audit",
+    "theorem": "A109671Research.surjective_of_three_boundary_coverage",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Audit",
+    "theorem": "A109671RetryAudit.surjective_iff_small_modular_representatives",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Audit",
+    "theorem": "OMA.R_OeisA109671_conjecture_R1.main",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Boundary",
+    "theorem": "A109671Research.seed_right_endpoint",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Boundary",
+    "theorem": "A109671Research.seed_boundaryListRow_correct",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "BoundaryClassification",
+    "theorem": "A109671Research.focus_four_back",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "BoundaryClassification",
+    "theorem": "A109671Research.seed_nonexceptional_boundary",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "BoundaryClassification",
+    "theorem": "A109671Research.seed_three_nonexceptional_boundary",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "BoundaryCriterion",
+    "theorem": "A109671Research.surjective_of_three_boundary_coverage",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "BoundaryDeficit",
+    "theorem": "A109671Research.seed_right_deficit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "BoundaryDeficit",
+    "theorem": "A109671Research.scanDeficit_seed_boundary",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Deficit",
+    "theorem": "A109671Research.focusingDeficit_le_iff",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Deficit",
+    "theorem": "A109671Research.deficit_dyadic_endpoint",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Deficit",
+    "theorem": "A109671Research.seed_five",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Dyadic",
+    "theorem": "A109671Research.dyadic_endpoint_odd",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Dyadic",
+    "theorem": "A109671Research.dyadic_endpoint_even",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Dyadic",
+    "theorem": "A109671Research.boundaryAux_correct",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Dyadic",
+    "theorem": "A109671Research.dyadicRow_correct",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_4",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_5",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_6",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_7",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_8",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_9",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_10",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_11",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_12",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_13",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_14",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_15",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_16",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_17",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_18",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_19",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_20",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.certified_power_21",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "FinitePowers",
+    "theorem": "A109671Research.powers_two_through_21",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Framework",
+    "theorem": "A109671Research.seed_block",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Framework",
+    "theorem": "A109671Research.seed_similarity",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Framework",
+    "theorem": "A109671Research.surjective_of_seeds_and_powers",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Framework",
+    "theorem": "A109671Research.linear_bound",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Modular",
+    "theorem": "A109671Research.units_two_pow_generated",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Modular",
+    "theorem": "A109671Research.odd_multiplier_mod_two_pow",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Modular",
+    "theorem": "A109671Research.every_two_adic_order",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Modular",
+    "theorem": "A109671Research.surjective_mod_two_power",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "SeedGraph",
+    "theorem": "A109671Research.boundaryType_step",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "SeedGraph",
+    "theorem": "A109671Research.BoundaryType.attains",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "SizeControl",
+    "theorem": "A109671RetryAudit.exact_of_small_modular_representative",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "SizeControl",
+    "theorem": "A109671RetryAudit.surjective_of_small_modular_representatives",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "SizeControl",
+    "theorem": "A109671RetryAudit.surjective_iff_small_modular_representatives",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "module": "Streaming",
+    "theorem": "A109671Research.dyadicListRow_value",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+]

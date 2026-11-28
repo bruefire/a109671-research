@@ -1,0 +1,235 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\title{Local boundary structure and finite certificates for A109671}
+\author{Research notes accompanying the Lean files}
+\date{28 November 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Scope.} The surjectivity conjecture for A109671 remains
+unproved. These notes explain structural results and a finite certificate
+construction. No claim of priority or completeness of a literature search
+is made. The linked Lean files specify the precise formal statements.
+
+\section{Definitions and the known boundary formulas}
+Put $a(0)=0$, $a(1)=1$, and
+\[
+ a(2n)=a(n),\qquad a(2n+1)=F(a(2n-1),a(n)),\qquad
+ F(x,y)=\begin{cases}x-y&x>y,\\x+y&x\leq y.\end{cases}
+\]
+For positive indices, $a(n)>0$, and $a(n)$ is even precisely when $3\mid n$.
+Larsen's focusing argument yields a 3-scaled prefix in the last quarter
+of each sufficiently large dyadic interval. In particular,
+\[
+ a(2^{2r+1}-1)=3^r,\qquad
+ a(2^{2r+2}-1)=2\cdot3^r.
+\]
+These are known formulas from \cite{Larsen}; our file
+\texttt{Dyadic.lean} derives them from the previously checked 3-seed.
+
+Write $\operatorname{Focus}(B)$ for the inequalities
+\[
+ 2a(j)\leq\sum_{i=j+1}^{B-1}a(i)+2\quad(0<j<B).
+\]
+A seed $(p,B)$ means
+\[
+ B>0,\quad6\mid B,\quad\operatorname{Focus}(B),\quad
+ a(B)+1=p,\quad a(B+2)=p.
+\]
+The seed $(3,12)$ is checked directly from the recurrence.
+
+\section{Eventual affine behavior at a fixed offset}
+\begin{theorem}
+For each $k>0$ and $\epsilon\in\{0,1\}$ there are $q_\epsilon\in\Q_{\geq0}$,
+$b_\epsilon\in\Z$, and $R$ such that
+\[
+ a(2^{2r+\epsilon}+k)=q_\epsilon3^r+b_\epsilon\quad(r\geq R),
+ \qquad b_\epsilon\equiv a(k)\pmod2.
+\]
+\end{theorem}
+\begin{proof}
+Let $E_r(k)=a(2^{2r}+k)$ and $O_r(k)=a(2^{2r+1}+k)$.
+For sufficiently large $r$, their even offsets satisfy
+\[
+ E_r(2h)=O_{r-1}(h),\qquad O_r(2h)=E_r(h).
+\]
+At positive odd offsets greater than one, they satisfy
+\[
+ E_r(2h+1)=F(E_r(2h-1),O_{r-1}(h)),\quad
+ O_r(2h+1)=F(O_r(2h-1),E_r(h)).
+\]
+The offset-one cases follow from the known endpoint formulas and
+$a(2^m)=1$. Strong induction on $k$ now applies. Replacing $r$ by $r-1$
+divides the rational coefficient by 3 and leaves the integral constant
+unchanged. Two affine expressions in $3^r$ have an eventually fixed
+order, so applying $F$ eventually adds or subtracts them.
+
+Both addition and subtraction give the same constant term modulo 2.
+Thus the constants follow the parity recurrence of $a(k)$, including
+the offset-one base case. A negative coefficient would eventually make
+the positive integer $a(2^{2r+\epsilon}+k)$ negative, so the coefficient
+is nonnegative. All parts of this argument, including the eventual
+comparison, are checked in \texttt{Affine.lean}.
+\end{proof}
+
+If $k\equiv0\pmod3$, both coefficients are positive. If $k\equiv1\pmod3$,
+the coefficient for $O$ is positive; if $k\equiv2\pmod3$, that for $E$
+is positive. Indeed, in these cases a zero coefficient would force a
+constant of the wrong parity for the index $2^{2r+\epsilon}+k$.
+Any remaining zero-coefficient case is eventually a positive odd constant.
+
+\begin{corollary}
+For a fixed even $M$ and a fixed $K$, there is $R$ such that
+\[
+ a(2^m+k)\ne M\qquad(m\geq R,\ 0\leq k\leq K).
+\]
+For each fixed $k>0$ one also has, for all sufficiently large $m$,
+\[
+ a(2^{m+4}+k)+3a(2^m+k)=4a(2^{m+2}+k).
+\]
+\end{corollary}
+These statements concern fixed windows. They do not exclude appearances
+at offsets that grow with the exponent, and do not disprove surjectivity.
+
+\section{An exact focusing deficit}
+Define
+\[
+ D(0)=0,\qquad D(n+1)=\max\{D(n)-a(n+1),\,2a(n+1)\},
+\]
+where subtraction is truncated at zero. Induction gives the exact criterion
+\[
+ D(n)\leq t\quad\Longleftrightarrow\quad
+ 2a(j)\leq\sum_{i=j+1}^{n}a(i)+t\quad(1\leq j\leq n).
+\]
+Consequently $\operatorname{Focus}(n+1)$ is equivalent to $D(n)\leq2$.
+Also $D(n)\leq n+1$, using the bound $2a(n)\leq n+1$.
+
+\begin{theorem}
+For every $m>0$,
+\[
+ D(2^m-1)=2a(2^m-1).
+\]
+\end{theorem}
+\begin{proof}
+Set $L=2^{j+1}-1$ and $C=6\cdot2^j=3(L+1)$.
+The 3-copy gives $a(C+k)=3a(k)$ for $1\leq k\leq L$.
+The deficit inequalities for indices after $C$ therefore scale by 3.
+For an earlier index $i\leq C$, its left side is at most
+$i+1\leq C+1=3L+4$. The copied suffix has sum at least $3L$,
+and $3D(L)\geq6$. Hence these earlier inequalities impose no stronger
+bound than $3D(L)$.
+
+Conversely, restricting the deficit inequalities to the copied suffix
+and dividing by 3 gives $D(L)\leq\lfloor D(C+L)/3\rfloor$.
+It follows that $D(C+L)=3D(L)$. The base cases $D(1)=2$ and $D(3)=4$
+and the endpoint recurrence prove the assertion.
+This proof uses no conjecture that dyadic endpoints are record maxima.
+\end{proof}
+
+\section{Seed boundaries and finite proof certificates}
+Suppose $(p,B)$ is a seed, $d\geq1$, and, for $0<t<2^d$,
+\[
+ a(B/2+t)=p\,a(t),\qquad b=a(B/2+2^d).
+\]
+Induction on scale, with strong induction inside a block, gives
+\[
+ a(2^j(B/2)+t)=p\,a(t)\qquad(0<t<2^{j+d}).
+\]
+Let $U=B/2+2^d$ and write $e(m)=a(2^m-1)$. Then
+\[
+ a(2^jU-1)=p\,e(j+d),\quad a(2^jU)=b.
+\]
+For $j\geq1$ the corresponding deficit is
+\[
+ D(2^jU-1)=2p\,e(j+d).
+\]
+To see the last identity, the focusing condition at $2^j(B/2)$ gives
+initial deficit 2 immediately before that point. After the first copied
+value $p$, the deficit is $2p$. Subsequent copied values scale the deficit
+recurrence by $p$, reducing the endpoint to the previous theorem.
+
+These identities allow a window after $2^jU$ to be computed using only
+windows of half the width at lower scales. The number of recurrence
+updates is linear in the window width; bit complexity still depends on
+the values. This avoids computing the entire preceding sequence.
+
+The file \texttt{SeedGraph.lean} proves a certificate rule: a computed
+window with deficit 2 before a candidate, the required two seed values,
+and a checked short prefix produces another boundary type. The generated
+file \texttt{FinitePowers.lean} uses 21 such types and proves
+\[
+ \forall e\leq21\ \exists n>0:\quad a(n)=2^e.
+\]
+Every finite edge computation is checked by \texttt{decide +kernel}.
+The final axiom report contains only \texttt{propext},
+\texttt{Classical.choice}, and \texttt{Quot.sound}.
+This finite theorem does not establish the same statement for all $e$.
+
+\section{Surjectivity modulo every power of two}
+\begin{theorem}
+For every $e\geq0$ and $m\geq0$, there is $n>0$ such that
+\[
+ a(n)\equiv m\pmod{2^e}.
+\]
+\end{theorem}
+\begin{proof}
+First, every finite 2-adic order occurs. Orders 0, 1, and 2 are supplied
+by the values 1, 2, and 4. For $t\geq3$, take $r=2^{t-2}$.
+The boundary formula and the next greedy step give an occurrence of
+$3^r-1$. The standard lifting-the-exponent formula gives
+\[
+ v_2(3^r-1)=2+v_2(r)=t.
+\]
+Thus, for every $t$, some attained value is $2^t x$ with $x$ odd.
+
+Next, 3 and 5 generate all odd residue classes modulo every power of 2.
+For modulus $2^{s+2}$, the order of 5 is $2^s$; its powers give all
+units congruent to 1 modulo 4. Multiplying by 3 gives the other coset.
+Equivalently, the $2^{s+1}$ products $3^i5^j$, with $i\in\{0,1\}$
+and $0\leq j<2^s$, are distinct and exhaust the units.
+
+Given a positive target $m=2^t y$ with $y$ odd, choose an attained
+$2^t x$ of that 2-adic order. Select $i,j\geq0$ such that
+$x3^i5^j\equiv y\pmod{2^e}$. The verified 3- and 5-seeds allow
+multiplication of any attained value by $3^i5^j$, producing the required
+residue. For target zero, use a value of 2-adic order $e$.
+The complete proof is in \texttt{Modular.lean}.
+\end{proof}
+This is a consequence of the seed similarities and standard number theory;
+no novelty is asserted. It does not eliminate the odd cofactor in
+$2^t x$, and therefore does not prove that $2^t$ itself occurs for every $t$.
+For example, the construction for $t=4$ gives $a(513)=80$, not 16.
+
+\section{A separate sufficient condition for surjectivity}
+Consider the following unproved boundary-coverage property:
+for every positive odd $b$ with $3\nmid b$, there is a 3-seed $B$ with
+$a(B+4)=b$.
+
+\begin{theorem}
+Boundary coverage implies that every positive integer occurs in $a$.
+\end{theorem}
+\begin{proof}
+First let $3\nmid M$. Choose a sufficiently large $A$, either $3^r$
+or $2\cdot3^r$, with parity opposite to $M$, and put $b=A-M$.
+Then $b>0$ is odd and $3\nmid b$. Obtain its 3-seed $B$ from coverage.
+At a suitable scale, the value immediately before the right boundary is
+$A$, and the boundary value is $b$. The next greedy step is the positive
+difference $A-b=M$. If $3\mid M$, remove factors of 3 and then use the
+already proved multiplication-by-3 property of the sequence.
+The precise construction is in \texttt{BoundaryCriterion.lean}.
+\end{proof}
+Boundary coverage itself is not proved. Its difficulty relative to the
+earlier seed-and-powers hypotheses has not been established.
+
+\begin{thebibliography}{1}
+\bibitem{Larsen} D. Larsen, \emph{Focusing Sequences and Self-Similarity},
+The Fibonacci Quarterly 58 (2020), 231--240.
+\url{https://www.fq.math.ca/Papers/58-3/larsen021620.pdf}
+\end{thebibliography}
+\end{document}
